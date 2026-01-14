@@ -1,0 +1,21 @@
+{
+  "id": "globals-9dcc5399-2344-4f51-8130-a7b1b554ecad",
+  "name": "Accsa Workspace Globals",
+  "values": [
+    {
+      "key": "workspace_id",
+      "value": "9dcc5399-2344-4f51-8130-a7b1b554ecad",
+      "type": "default",
+      "enabled": true
+    },
+    {
+      "key": "api_version",
+      "value": "v1",
+      "type": "default",
+      "enabled": true
+    }
+  ],
+  "_postman_variable_scope": "globals",
+  "_postman_exported_at": "2026-01-14T22:36:37.510135Z",
+  "_postman_exported_using": "Git Integration"
+}

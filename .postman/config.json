@@ -1,0 +1,22 @@
+{
+  "workspace": {
+    "id": "9dcc5399-2344-4f51-8130-a7b1b554ecad"
+  },
+  "entities": {
+    "collections": [
+      "../postman/collections/accsa.json"
+    ],
+    "environments": [
+      "../environments/accsa---development.json",
+      "../environments/accsa---staging.json",
+      "../environments/accsa---production.json"
+    ],
+    "specs": [
+      "../postman/specs/accsa.yaml"
+    ],
+    "flows": [],
+    "globals": [
+      "../postman/globals/workspace.postman_globals.json"
+    ]
+  }
+}
